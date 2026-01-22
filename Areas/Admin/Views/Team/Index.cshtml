@@ -1,0 +1,56 @@
+﻿@model List<Team>
+
+<!-- Begin Page Content -->
+<div class="container-fluid">
+
+    <!-- Page Heading -->
+    <h1 class="h3 mb-2 text-gray-800">Tables</h1>
+    <p class="mb-4">
+        DataTables is a third party plugin that is used to generate the demo table below.
+        For more information about DataTables, please visit the <a target="_blank"
+                                                                   href="https://datatables.net">official DataTables documentation</a>.
+    </p>
+
+    <!-- DataTales Example -->
+    <div class="card shadow mb-4">
+        <div class="card-header py-3">
+            <h6 class="m-0 font-weight-bold text-primary">Team</h6>
+        </div>
+        <button type="submit" class="btn btn-worning" style="width:150px">Create</button>?
+        <div class="card-body">
+            <div class="table-responsive">
+                <table class="table table-bordered" id="dataTable" width="100%" cellspacing="0">
+                    <thead>
+                        <tr>
+                            <th>Id</th>
+                            <th>Name</th>
+                            <th>Profession</th>
+                            <th>ImagePath</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        @foreach(Team team in Model)
+                        {
+                        <tr>
+                            <td>@team.Id</td>
+                            <td>@team.Name</td>
+                            <td>@team.Profession</td>
+                            <td> img src="~/admin/img/@team.ImagePath" </td>
+                                <td><button type="submit" class="btn btn-primary" style="width:150px">Update</button>?</td>
+                                <td><button type="submit" class="btn btn-primary" style="width:150px">Delete</button>?</td>
+                        </tr>
+                        }
+
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+</div>
+<!-- /.container-fluid -->
+            </div>
+<!-- End of Main Content -->

@@ -1,0 +1,242 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ClassTime\\Desktop\\Imtahan\\FinalExamWebbApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{45B4DE1A-803A-4A62-8E64-749C41ACD169}|FinalExamWebbApp.csproj|c:\\users\\classtime\\desktop\\imtahan\\finalexamwebbapp\\areas\\admin\\views\\team\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45B4DE1A-803A-4A62-8E64-749C41ACD169}|FinalExamWebbApp.csproj|solutionrelative:areas\\admin\\views\\team\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45B4DE1A-803A-4A62-8E64-749C41ACD169}|FinalExamWebbApp.csproj|c:\\users\\classtime\\desktop\\imtahan\\finalexamwebbapp\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45B4DE1A-803A-4A62-8E64-749C41ACD169}|FinalExamWebbApp.csproj|solutionrelative:areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45B4DE1A-803A-4A62-8E64-749C41ACD169}|FinalExamWebbApp.csproj|c:\\users\\classtime\\desktop\\imtahan\\finalexamwebbapp\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45B4DE1A-803A-4A62-8E64-749C41ACD169}|FinalExamWebbApp.csproj|solutionrelative:areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45B4DE1A-803A-4A62-8E64-749C41ACD169}|FinalExamWebbApp.csproj|c:\\users\\classtime\\desktop\\imtahan\\finalexamwebbapp\\areas\\admin\\viewmodels\\createteamvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45B4DE1A-803A-4A62-8E64-749C41ACD169}|FinalExamWebbApp.csproj|solutionrelative:areas\\admin\\viewmodels\\createteamvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45B4DE1A-803A-4A62-8E64-749C41ACD169}|FinalExamWebbApp.csproj|c:\\users\\classtime\\desktop\\imtahan\\finalexamwebbapp\\areas\\admin\\viewmodels\\updateteam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45B4DE1A-803A-4A62-8E64-749C41ACD169}|FinalExamWebbApp.csproj|solutionrelative:areas\\admin\\viewmodels\\updateteam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45B4DE1A-803A-4A62-8E64-749C41ACD169}|FinalExamWebbApp.csproj|c:\\users\\classtime\\desktop\\imtahan\\finalexamwebbapp\\models\\team.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45B4DE1A-803A-4A62-8E64-749C41ACD169}|FinalExamWebbApp.csproj|solutionrelative:models\\team.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45B4DE1A-803A-4A62-8E64-749C41ACD169}|FinalExamWebbApp.csproj|c:\\users\\classtime\\desktop\\imtahan\\finalexamwebbapp\\areas\\admin\\controllers\\teamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45B4DE1A-803A-4A62-8E64-749C41ACD169}|FinalExamWebbApp.csproj|solutionrelative:areas\\admin\\controllers\\teamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45B4DE1A-803A-4A62-8E64-749C41ACD169}|FinalExamWebbApp.csproj|c:\\users\\classtime\\desktop\\imtahan\\finalexamwebbapp\\models\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45B4DE1A-803A-4A62-8E64-749C41ACD169}|FinalExamWebbApp.csproj|solutionrelative:models\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45B4DE1A-803A-4A62-8E64-749C41ACD169}|FinalExamWebbApp.csproj|c:\\users\\classtime\\desktop\\imtahan\\finalexamwebbapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45B4DE1A-803A-4A62-8E64-749C41ACD169}|FinalExamWebbApp.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45B4DE1A-803A-4A62-8E64-749C41ACD169}|FinalExamWebbApp.csproj|c:\\users\\classtime\\desktop\\imtahan\\finalexamwebbapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45B4DE1A-803A-4A62-8E64-749C41ACD169}|FinalExamWebbApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45B4DE1A-803A-4A62-8E64-749C41ACD169}|FinalExamWebbApp.csproj|c:\\users\\classtime\\desktop\\imtahan\\finalexamwebbapp\\wwwroot\\admin\\vendor\\fontawesome-free\\package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{45B4DE1A-803A-4A62-8E64-749C41ACD169}|FinalExamWebbApp.csproj|solutionrelative:wwwroot\\admin\\vendor\\fontawesome-free\\package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45B4DE1A-803A-4A62-8E64-749C41ACD169}|FinalExamWebbApp.csproj|c:\\users\\classtime\\desktop\\imtahan\\finalexamwebbapp\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45B4DE1A-803A-4A62-8E64-749C41ACD169}|FinalExamWebbApp.csproj|solutionrelative:areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UpdateTeam.cs",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\Desktop\\Imtahan\\FinalExamWebbApp\\Areas\\Admin\\ViewModels\\UpdateTeam.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\ViewModels\\UpdateTeam.cs",
+              "ToolTip": "C:\\Users\\ClassTime\\Desktop\\Imtahan\\FinalExamWebbApp\\Areas\\Admin\\ViewModels\\UpdateTeam.cs",
+              "RelativeToolTip": "Areas\\Admin\\ViewModels\\UpdateTeam.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T10:21:22.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateTeamVm.cs",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\Desktop\\Imtahan\\FinalExamWebbApp\\Areas\\Admin\\ViewModels\\CreateTeamVm.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\ViewModels\\CreateTeamVm.cs",
+              "ToolTip": "C:\\Users\\ClassTime\\Desktop\\Imtahan\\FinalExamWebbApp\\Areas\\Admin\\ViewModels\\CreateTeamVm.cs",
+              "RelativeToolTip": "Areas\\Admin\\ViewModels\\CreateTeamVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T10:21:07.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\Desktop\\Imtahan\\FinalExamWebbApp\\Models\\Common\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Models\\Common\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\ClassTime\\Desktop\\Imtahan\\FinalExamWebbApp\\Models\\Common\\BaseEntity.cs",
+              "RelativeToolTip": "Models\\Common\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T08:58:28.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Team.cs",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\Desktop\\Imtahan\\FinalExamWebbApp\\Models\\Team.cs",
+              "RelativeDocumentMoniker": "Models\\Team.cs",
+              "ToolTip": "C:\\Users\\ClassTime\\Desktop\\Imtahan\\FinalExamWebbApp\\Models\\Team.cs",
+              "RelativeToolTip": "Models\\Team.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T08:56:30.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\Desktop\\Imtahan\\FinalExamWebbApp\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ClassTime\\Desktop\\Imtahan\\FinalExamWebbApp\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-22T08:55:41.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\Desktop\\Imtahan\\FinalExamWebbApp\\Areas\\Admin\\Views\\Team\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Team\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ClassTime\\Desktop\\Imtahan\\FinalExamWebbApp\\Areas\\Admin\\Views\\Team\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Team\\Index.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACoAAAB7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-22T08:52:18.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TeamController.cs",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\Desktop\\Imtahan\\FinalExamWebbApp\\Areas\\Admin\\Controllers\\TeamController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\TeamController.cs",
+              "ToolTip": "C:\\Users\\ClassTime\\Desktop\\Imtahan\\FinalExamWebbApp\\Areas\\Admin\\Controllers\\TeamController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\TeamController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T08:47:45.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "package.json",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\Desktop\\Imtahan\\FinalExamWebbApp\\wwwroot\\admin\\vendor\\fontawesome-free\\package.json",
+              "RelativeDocumentMoniker": "wwwroot\\admin\\vendor\\fontawesome-free\\package.json",
+              "ToolTip": "C:\\Users\\ClassTime\\Desktop\\Imtahan\\FinalExamWebbApp\\wwwroot\\admin\\vendor\\fontawesome-free\\package.json",
+              "RelativeToolTip": "wwwroot\\admin\\vendor\\fontawesome-free\\package.json",
+              "ViewState": "AgIAADQAAAAAAAAAAAAAADkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-22T08:32:36.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\Desktop\\Imtahan\\FinalExamWebbApp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\ClassTime\\Desktop\\Imtahan\\FinalExamWebbApp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T08:06:58.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\Desktop\\Imtahan\\FinalExamWebbApp\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\ClassTime\\Desktop\\Imtahan\\FinalExamWebbApp\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T08:05:38.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\Desktop\\Imtahan\\FinalExamWebbApp\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ClassTime\\Desktop\\Imtahan\\FinalExamWebbApp\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB8AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-22T08:01:57.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\Desktop\\Imtahan\\FinalExamWebbApp\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "C:\\Users\\ClassTime\\Desktop\\Imtahan\\FinalExamWebbApp\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAgwBMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-22T08:01:56.054Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1203,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
